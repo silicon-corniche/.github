@@ -8,7 +8,7 @@
 
 Founders who join take a glass headquarters on the Corniche: a storefront where companies can see the work and meet the people behind it.
 
-| | |
+| For | What you find here |
 |---|---|
 | **Founders** | Show what you are building. We start with young founders. |
 | **Companies** | Find products to acquire, pilot or invest in. |
